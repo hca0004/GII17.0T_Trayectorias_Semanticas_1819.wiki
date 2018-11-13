@@ -1,0 +1,12 @@
+## Enlaces de artículos relacionados
+
+### Información general:
+
+* https://infoscience.epfl.ch/record/200384/files/a49-yan.pdf
+* https://www.researchgate.net/publication/262391903_Semantic_Trajectories_Modeling_and_Analysis
+
+### Información sobre problemas específicos:
+
+* http://lbd.udc.es/Repository/Publications/Drafts/1492765360562_semanticTrajectories.pdf
+* https://doclib.uhasselt.be/dspace/bitstream/1942/7905/1/07-GIS.pdf
+* http://www.ee.cuhk.edu.hk/~xgwang/traj_single/singlecam_final.pdf
