@@ -10,3 +10,7 @@
 * http://lbd.udc.es/Repository/Publications/Drafts/1492765360562_semanticTrajectories.pdf
 * https://doclib.uhasselt.be/dspace/bitstream/1942/7905/1/07-GIS.pdf
 * http://www.ee.cuhk.edu.hk/~xgwang/traj_single/singlecam_final.pdf
+
+### Trabajos relacionados:
+
+* http://lbd.udc.es/Repository/Publications/Drafts/1492678607749_trayectoriasSemanticas_JISBD.pdf
