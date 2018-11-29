@@ -14,3 +14,4 @@
 ### Trabajos relacionados:
 
 * http://lbd.udc.es/Repository/Publications/Drafts/1492678607749_trayectoriasSemanticas_JISBD.pdf
+* http://www.gpsvisualizer.com/
