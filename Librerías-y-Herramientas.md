@@ -23,3 +23,6 @@
 # Ejemplos
 
 https://github.com/nsaguirre/SemanticTrajectoriesPathfinding
+
+# Aplicaciones
+- CARTO: https://carto.com/
