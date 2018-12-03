@@ -5,6 +5,8 @@
 * https://infoscience.epfl.ch/record/200384/files/a49-yan.pdf
 * https://www.researchgate.net/publication/262391903_Semantic_Trajectories_Modeling_and_Analysis
 
+* https://hal.archives-ouvertes.fr/tel-01490179v2/document
+
 ### Información sobre problemas específicos:
 
 * http://lbd.udc.es/Repository/Publications/Drafts/1492765360562_semanticTrajectories.pdf
