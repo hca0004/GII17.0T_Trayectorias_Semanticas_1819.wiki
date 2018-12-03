@@ -17,3 +17,7 @@
 - OSMosis: https://wiki.openstreetmap.org/wiki/Osmosis  
 ** https://wiki.openstreetmap.org/wiki/Osmosis/PostGIS_Setup  
 ** http://skipperkongen.dk/2012/08/02/import-osm-data-into-postgis-using-osmosis/  
+
+# Ejemplos
+
+https://github.com/nsaguirre/SemanticTrajectoriesPathfinding
