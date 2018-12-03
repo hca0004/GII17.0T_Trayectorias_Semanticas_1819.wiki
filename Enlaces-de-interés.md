@@ -5,7 +5,7 @@
 * https://infoscience.epfl.ch/record/200384/files/a49-yan.pdf
 * https://www.researchgate.net/publication/262391903_Semantic_Trajectories_Modeling_and_Analysis
 
-* https://hal.archives-ouvertes.fr/tel-01490179v2/document
+* (Tésis Completa) A Framework for Automatic Annotation of Semantic Trajectories: https://hal.archives-ouvertes.fr/tel-01490179v2/document
 
 ### Información sobre problemas específicos:
 
