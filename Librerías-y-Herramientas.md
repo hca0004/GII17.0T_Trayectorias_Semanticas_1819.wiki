@@ -8,6 +8,8 @@
 
 - TrackToTrip: https://pypi.org/project/tracktotrip/#description
 
+- https://openresearchsoftware.metajnl.com/articles/10.5334/jors.163/  
+
 # Bases de Datos
 
 - PostGIS: https://postgis.net/  
