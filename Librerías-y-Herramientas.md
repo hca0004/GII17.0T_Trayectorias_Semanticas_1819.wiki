@@ -15,6 +15,7 @@
 - PostGIS: https://postgis.net/  
 ** https://anitagraser.com/2018/04/16/movement-data-in-gis-12-why-you-should-be-using-postgis-trajectories/  
 ** https://anitagraser.com/2016/11/07/movement-data-in-gis-3-visualizing-massive-trajectory-datasets/  
+*** Ayuda: https://live.osgeo.org/es/quickstart/postgis_quickstart.html
 
 - OSMosis: https://wiki.openstreetmap.org/wiki/Osmosis  
 ** https://wiki.openstreetmap.org/wiki/Osmosis/PostGIS_Setup  
