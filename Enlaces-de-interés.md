@@ -2,6 +2,11 @@
 
 ### Información general:
 
+* https://www.josis.org/index.php/josis/article/viewFile/263/159
+* https://www.microsoft.com/en-us/research/publication/trajectory-data-mining-an-overview/
+* https://cci.drexel.edu/bigdata/bigdata2016/files/Tutorial2.pdf
+
+
 * https://infoscience.epfl.ch/record/200384/files/a49-yan.pdf
 * https://www.researchgate.net/publication/262391903_Semantic_Trajectories_Modeling_and_Analysis
 
