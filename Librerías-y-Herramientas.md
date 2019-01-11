@@ -10,6 +10,10 @@
 
 - https://openresearchsoftware.metajnl.com/articles/10.5334/jors.163/  
 
+- http://www.pythondiario.com/2018/09/gmaps-google-maps-en-jupyter-notebook.html?fbclid=IwAR13EK7xfXn-cPUol9SiUmxjrsG6Q8Lbz1sfjxr5pmnVFDoxkgFTq5ue4iU
+
+- http://www.pythondiario.com/2018/08/las-7-mejores-librerias-de-python-para.html?fbclid=IwAR2PAqot3kMwaxVl-ROkTeTfsCQzBTln1iQN5W3Xuwtsxm6u885IZMBaohI
+
 # Bases de Datos
 
 - PostGIS: https://postgis.net/  
