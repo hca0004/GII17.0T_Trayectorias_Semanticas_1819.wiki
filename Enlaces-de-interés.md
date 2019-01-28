@@ -12,6 +12,8 @@
 
 * (Tésis Completa) A Framework for Automatic Annotation of Semantic Trajectories: https://hal.archives-ouvertes.fr/tel-01490179v2/document
 
+* Managing Massive Trajectories on the Cloud (2016) https://www.microsoft.com/en-us/research/wp-content/uploads/2016/09/TrajectoryManageOnTheCloud.pdf
+
 ### Información sobre problemas específicos:
 
 * http://lbd.udc.es/Repository/Publications/Drafts/1492765360562_semanticTrajectories.pdf
